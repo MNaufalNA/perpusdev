@@ -1,0 +1,9 @@
+.navbar-default, .nav-tabs1, .search-form, .banner-info a, .submit-button input[type="submit"]:hover, .search-form, .portfolio-description > a span:hover, .course-submit, .submit_1:hover, input.btn.btn-primary.btn-lg1.btn-block, .radial_but, .pagination>.active>a, .pagination>.active>span, .pagination>.active>a:hover, .pagination>.active>span:hover, .pagination>.active>a:focus, .pagination>.active>span:focus, span.icon_5:before, .marked-list li:before, .more_btn:hover, .details {
+    background:#069 !important;
+}
+.read-more:after, .speaker_item a, address a:hover, .copy p a:hover, .breadcrumb1 li a, .entry-content h6 a:hover, .author-box_right h5 a:hover, ul.meta-post li:before, .dropcap, figure.team_member figcaption h3 a:hover, figure.team_member figcaption p a:hover, ul.social-person li a:hover, .pagination>.active>a, .pagination>.active>span, .pagination>.active>a:hover, .pagination>.active>span:hover, .pagination>.active>a:focus, .pagination>.active>span:focus, .service_3-left h4 a, .icon2, a.link4, a{
+	color: #333;
+}
+.navbar-default, .submit_1:hover, .more_btn:hover, ul.items_list h3, ul.items_list1 h3, .navbar-default .navbar-collapse, .navbar-default .navbar-form {
+	border-color: #069;
+}

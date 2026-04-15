@@ -1,0 +1,23 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 11.00
+# Visual Studio 2010
+Project("{1863889A-00DF-4350-BA39-669CA949CB81}") = "bsn", "bsn.phpproj", "{7CA1B51D-43E2-4935-83EB-27695A8B635F}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Local|PHP 5.2 = Local|PHP 5.2
+		Production|PHP 5.2 = Production|PHP 5.2
+		Staging|PHP 5.2 = Staging|PHP 5.2
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{7CA1B51D-43E2-4935-83EB-27695A8B635F}.Local|PHP 5.2.ActiveCfg = Local|PHP 5.2
+		{7CA1B51D-43E2-4935-83EB-27695A8B635F}.Local|PHP 5.2.Deploy.0 = Local|PHP 5.2
+		{7CA1B51D-43E2-4935-83EB-27695A8B635F}.Production|PHP 5.2.ActiveCfg = Production|PHP 5.2
+		{7CA1B51D-43E2-4935-83EB-27695A8B635F}.Production|PHP 5.2.Deploy.0 = Production|PHP 5.2
+		{7CA1B51D-43E2-4935-83EB-27695A8B635F}.Staging|PHP 5.2.ActiveCfg = Staging|PHP 5.2
+		{7CA1B51D-43E2-4935-83EB-27695A8B635F}.Staging|PHP 5.2.Deploy.0 = Staging|PHP 5.2
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+EndGlobal

@@ -1,0 +1,27 @@
+"How to Activate Chat Slims?"
+14:17 11-Apr-16
+By Haniefhan | haniefhan@gmail.com
+
+
+STEP 1 : activate your chat server
+1. open your command line (in windows : cmd)
+2. go to your slims file in your server (example : C:\xampp\htdocs\slims)
+	cmd > cd C:\xampp\htdocs\slims
+
+3. execute file "chatserver.php" with php
+	cmd > php chatserver.php
+
+4. your server has been running, don't close the command line!
+
+STEP 2 : check your chat
+1. open your slims in browser (example : http://localhost/slims)
+2. open chat button in right bottom
+3. look in your command line, there is some line added, like :
+	12016-04-11 14:16:10: Someone has connected.
+	2016-04-11 14:18:06: Someone has disconnected.
+	12016-04-11 14:20:26: Someone has connected.
+
+4. back to browser, enter your name, enter your message
+5. open admin side
+6. check in the chat.
+7. Yup, your message is here! Chat is working!

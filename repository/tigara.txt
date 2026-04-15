@@ -1,0 +1,32 @@
+<html>
+<HEAD>
+<TITLE>TIGARA.CO.ID Official Website</TITLE>
+</HEAD>
+
+
+<body bgcolor="#ffffff">
+
+<TABLE BORDER=0 align=center cellpadding=0 cellspacing=0 height=79% width=79%>
+
+
+
+<TR>
+<td align="CENTER">
+<img src="underconstruc.gif" border="0" width="600" height="300"><br><br>
+<font face="arial,helvetica,sans-serif" size="5px" color="blue">
+TIGARA.CO.ID<br>
+Your Partner in Insurance Services<br><br<br>
+Under Construction, we will back soon!<br<br>
+
+
+</font>
+</td></tr>
+
+</table>
+
+
+
+
+</body>
+
+</html>
